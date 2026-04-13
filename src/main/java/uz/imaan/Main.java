@@ -77,6 +77,7 @@ public class Main{
     }
 
     public static void searchProducts() {
+        scanner.nextLine();
         System.out.println("Enter product name to search: ");
         String input = scanner.nextLine().toLowerCase().trim();
 
